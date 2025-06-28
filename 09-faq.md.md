@@ -14,7 +14,7 @@
 
 ## Où demander de l'aide ?
 - Ouvrez une issue sur GitHub
-- Rejoignez le Discord du projet ([lien](https://github.com/badboy012121/SuperAuth/blob/main/README.md))
+- Rejoignez le Discord du projet ()
 
 ---
 
